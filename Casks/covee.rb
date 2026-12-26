@@ -1,6 +1,6 @@
 cask "covee" do
-  version "0.2.4"
-  sha256 "d21d0d4b8ff82ce652860fee99c4d9b4155d70e4d3a23911b0f8c9047fda391e"
+  version "0.2.5"
+  sha256 "835bf4a7bf65ee0fcd49bac9feceea9864502b83e673045631e1f0b464a59349"
 
   url "https://github.com/covee-io/covee/releases/download/v#{version}/Covee.dmg"
   name "Covee"

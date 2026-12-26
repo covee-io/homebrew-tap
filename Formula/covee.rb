@@ -1,28 +1,28 @@
 class Covee < Formula
   desc "Build and run your own private network"
   homepage "https://covee.io"
-  version "0.2.4"
+  version "0.2.5"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/covee-io/covee/releases/download/v0.2.4/covee_0.2.4_darwin_arm64.tar.gz"
-      sha256 "b94954c61e0357e02cbbd0b1da0858179ce51767b16b293d6ce348923a094987"
+      url "https://github.com/covee-io/covee/releases/download/v0.2.5/covee_0.2.5_darwin_arm64.tar.gz"
+      sha256 "08fedd78bc4ae2d66cfc110e4764ab92a498f29e1e7168851d03f44d106f51a0"
     end
     on_intel do
-      url "https://github.com/covee-io/covee/releases/download/v0.2.4/covee_0.2.4_darwin_amd64.tar.gz"
-      sha256 "db5b254314de089aaf8ef7bee80acbad3280d2bc3325f26756243213d4499dc4"
+      url "https://github.com/covee-io/covee/releases/download/v0.2.5/covee_0.2.5_darwin_amd64.tar.gz"
+      sha256 "be2e80f5afebca882ed95b0703939bbd1429e4a23083e71d675c80cd1ccafb10"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/covee-io/covee/releases/download/v0.2.4/covee_0.2.4_linux_arm64.tar.gz"
-      sha256 "7296b464afb718c705630710620dee63271d5c5d5b2f773146e2a69c93afd3ee"
+      url "https://github.com/covee-io/covee/releases/download/v0.2.5/covee_0.2.5_linux_arm64.tar.gz"
+      sha256 "206d9ed6021cbc7f09ebf36a2c4a0c437bf389554ac3f0b5c9063a57e69305f2"
     end
     on_intel do
-      url "https://github.com/covee-io/covee/releases/download/v0.2.4/covee_0.2.4_linux_amd64.tar.gz"
-      sha256 "6f1c4af57ce54688f6dc4e5c032a1e6c459d92d92618cdf2c7ffa4e6e5df24eb"
+      url "https://github.com/covee-io/covee/releases/download/v0.2.5/covee_0.2.5_linux_amd64.tar.gz"
+      sha256 "b8396526ac44924d54d76317bebe62a05763be5fda85015c9cd550787ba37c7c"
     end
   end
 
